@@ -94,7 +94,14 @@ footer .links a:hover{color:var(--ink)}
 @media (max-width:809px){.ab-quote p{font-size:24px}}
 
 .ab-hero{padding-top:205px;padding-bottom:28px;display:grid;grid-template-columns:476px 1fr}
-.ab-hero h1{grid-column:2;margin:0;font-weight:500;font-size:72px;line-height:1.1;letter-spacing:-.03em}
+.ab-hero h1{grid-column:2;margin:0;font-weight:500;font-size:48px;line-height:1.1;letter-spacing:-.03em}
+/* portrait in the intro row's left column, placed as in her Figma (Dec 2), 130px from the page edge;
+   no hairline or "Info" label in this row (removed Dec 2); photo top lines up with the cap height
+   of the quote's first line (32px row padding + 8px inside the 32px/40px line); above the quote below 1200px */
+.ab-info .split{position:relative;border-top:0}
+@media (min-width:1200px){.ab-info .split>div{grid-column:2}}
+.ab-photo{position:absolute;left:90px;top:40px;width:272px;height:auto}
+@media (max-width:1199px){.ab-photo{position:static;width:min(272px,70%)}}
 .ab .split{padding:32px 0 96px}
 .ab .big+.big{margin-top:16px}
 .it{display:grid;grid-template-columns:1fr 1fr 120px;gap:24px;padding:18px 0 19px;border-bottom:1px solid var(--line)}
@@ -104,7 +111,7 @@ footer .links a:hover{color:var(--ink)}
 .it.two{grid-template-columns:200px 1fr}
 @media (max-width:1199px){.ab-hero{grid-template-columns:1fr}.ab-hero h1{grid-column:1}}
 @media (max-width:809px){
-  .ab-hero{padding-top:110px}.ab-hero h1{font-size:44px}
+  .ab-hero{padding-top:110px}.ab-hero h1{font-size:34px}
   .it,.it.two{grid-template-columns:1fr;gap:4px}
   .it span:nth-child(3){text-align:left}
 }
@@ -124,9 +131,9 @@ footer .links a:hover{color:var(--ink)}
 
 <main>
   <section class="pad ab-hero rise"><h1>About me</h1></section>
-  <section class="pad ab rise">
+  <section class="pad ab ab-info rise">
     <div class="row split">
-      <p class="label">Info</p>
+      <img class="ab-photo" src="images/home/evelin-portrait.jpg" width="720" height="1080" alt="Portrait of Evelin against white cloth, smiling and looking to the side">
       <div>
         <blockquote class="ab-quote"><p>&ldquo;I&rsquo;ve learned that people will forget what you said, people will forget what you did, but people will never forget how you made them feel.&rdquo;</p><cite>&mdash; Maya Angelou</cite></blockquote>
         <p class="big">I&rsquo;m Evelin, a fourth-year Industrial Design student at NID, interested in how people interact with the world around them and the experiences they take away.</p>
