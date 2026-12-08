@@ -10,14 +10,19 @@
 <link rel="stylesheet" href="next.css">
 <link rel="stylesheet" href="head.css">
 <style>
-/* Egg boiler DFA/DFM documentation, Figma YCOS82PTN323Dcdzt9ptTl, Page 1: frames
-   "Egg Boiler DFA DFM, page 1/2/3" (1754x1240 each), exported at 2x (Dec 8 2026) and saved at 2880 wide
-   to images/egg-boiler/f01-f03.jpg. Page colour matches the frames' off-white so the edges disappear.
-   To refresh: clone each frame, rescale(2), get_screenshot the clone, delete the clone. */
-html,body{margin:0;background:#f4f3ef}
+/* Egg boiler DFA/DFM case study = Figma YCOS82PTN323Dcdzt9ptTl, Page 1, frame "Desktop - 1" (30:114, 1754 wide).
+   Exported Dec 9 2026 at 2x (clone, hero render hidden, rescale(2), SHAPE_WITH_TEXT font sizes doubled by hand
+   because rescale() leaves them, get_screenshot, clone deleted), saved 2880 wide and cut into 3000px tiles:
+   images/egg-boiler/d1/t0-t5.jpg. The hero still is replaced by the exploded-view loop (hero.mp4, Blender,
+   white background, cropped to the boiler). Its box is the hero area in frame units: x 119, y 15, w 625, h 700
+   of the 1754 x 1827 frame slice in t0. multiply blends its white into the page so no edge shows. */
+html,body{margin:0;background:#fff}
 body{-webkit-font-smoothing:antialiased;overflow-x:hidden}
 .doc img{display:block;width:100%;height:auto}
-/* no "Next project" card here, so the footer sits straight under the last frame */
+.hero{position:relative}
+.hero video{position:absolute;left:6.784%;top:0.821%;width:35.63%;height:auto;aspect-ratio:1170/1310;
+  display:block;mix-blend-mode:multiply;pointer-events:none;background:#fff}
+/* no "Next project" card here, so the footer sits straight under the last tile */
 .nx{padding-top:0}
 </style>
 
@@ -34,9 +39,15 @@ body{-webkit-font-smoothing:antialiased;overflow-x:hidden}
 </header>
 
 <main class="doc">
-<img src="images/egg-boiler/f01.jpg?v=1208" width="2880" height="2036" alt="Egg Boiler: the redesigned 6-egg steam boiler, assembled. Design for manufacturing and assembly.">
-<img src="images/egg-boiler/f02.jpg?v=1208" width="2880" height="2036" alt="Teardown of the original and the redesign: housing from 3 parts to 1, control from 4 parts to 3, screws from 4 to 2, one top-down assembly direction." loading="lazy">
-<img src="images/egg-boiler/f03.jpg?v=1208" width="2880" height="2036" alt="Egg tray before and after with bigger cut-outs, 76 rupees of parts removed per unit, and the final redesign in exploded view." loading="lazy">
+<div class="hero">
+<img src="images/egg-boiler/d1/t0.jpg?v=1209" width="2880" height="3000" alt="Egg Boiler, design for manufacturing and assembly: a 6-egg steam boiler, taken apart and redesigned so it has fewer parts and goes together from one side. Principle function and process function.">
+<video src="images/egg-boiler/d1/hero.mp4?v=1209" poster="images/egg-boiler/d1/hero-poster.jpg?v=1209" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-label="The egg boiler coming apart into its parts and going back together while it turns"></video>
+</div>
+<img src="images/egg-boiler/d1/t1.jpg?v=1209" width="2880" height="3000" alt="Teardown of the original boiler and its part list, the part count going from 36 to 29 in the redesign, and the start of the DFA and DFM changes." loading="lazy">
+<img src="images/egg-boiler/d1/t2.jpg?v=1209" width="2880" height="3000" alt="DFA and DFM changes: the three-part housing made into one, and the four-part button made into a knob. The cost of the removed parts, and the bigger egg tray cut-outs." loading="lazy">
+<img src="images/egg-boiler/d1/t3.jpg?v=1209" width="2880" height="3000" alt="Orthographic drawing of the redesign, and the assembly sequence in 8 renders, everything going in from the top." loading="lazy">
+<img src="images/egg-boiler/d1/t4.jpg?v=1209" width="2880" height="3000" alt="Injection moulding of the lid in Fusion: fills in 0.53 s, no sink marks, one weld line by the vents, warpage 2.616 mm against a 2.238 mm tolerance. Then the final renders." loading="lazy">
+<img src="images/egg-boiler/d1/t5.jpg?v=1209" width="2880" height="521" alt="Final renders, continued." loading="lazy">
 </main>
 
 <section class="nx">
