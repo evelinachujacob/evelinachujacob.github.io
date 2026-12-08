@@ -131,7 +131,6 @@ td .ldot{margin-right:12px;vertical-align:1px}
 .z2{flex:30;background:#1C1C1C;color:#fff}
 .z3{flex:20;background:#8A8A8A;color:#fff}
 .z4{flex:15;background:#D2D2D2;color:var(--ink)}
-.why{margin-top:28px}
 .sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:28px;align-items:start}
 .sim .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .steps{display:grid;gap:24px}
@@ -145,6 +144,41 @@ td .ldot{margin-right:12px;vertical-align:1px}
 .tline .ldot:last-child{right:0}
 .tlabels{display:flex;justify-content:space-between;gap:24px;margin-top:12px;font-weight:500;font-size:15px}
 .tlabels span:last-child{text-align:right}
+
+/* everyday needs, movement */
+.needs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:40px clamp(14px,2vw,24px)}
+.needs figure{grid-column:span 2}
+.needs img{width:100%;aspect-ratio:10/7;object-fit:cover}
+.needs figcaption,.three figcaption{margin-top:14px}
+.needs figcaption b{display:block;font-weight:600}
+.needs figcaption span{color:var(--g);font-size:15px}
+.venn{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.venn h3{font-size:17px;font-weight:600;margin-bottom:14px}
+.venn img{width:min(230px,70%)}
+.venn p{color:var(--g);font-size:15px;max-width:30ch;margin-top:14px}
+.move{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.move img,.dia{mix-blend-mode:multiply;width:100%}
+.obs>h3{font-size:18px;font-weight:600;margin-bottom:6px}
+.obs li{padding:16px 0;border-bottom:1px solid var(--rule)}
+.obs li:last-child{border-bottom:0}
+.obs h4,.h4{font-size:17px;font-weight:600;margin:0}
+.obs p{color:var(--body);margin-top:4px}
+
+/* layout explorations, selected layout */
+.fig{margin-top:28px}
+.fig a{display:block}
+.key{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:22px}
+.key li{display:flex;align-items:center;gap:10px;font-weight:500;font-size:15px}
+.key i{width:16px;height:12px;border-radius:2px;flex:none}
+.sel{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:clamp(28px,5vw,72px);align-items:center;margin-top:22px}
+.sel .lead{font-size:17px;margin-top:10px}
+.sel .note{font-size:15px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:20px}
+.opts ul{margin-top:8px}
+.opts li{color:var(--body);padding:3px 0 3px 18px;position:relative}
+.opts li::before{content:"";position:absolute;left:2px;top:.8em;width:6px;height:6px;border-radius:50%;background:#9A9A9A}
+.opts .con{margin-top:10px;color:var(--ink)}
+.subhead{font-size:18px;font-weight:600;margin-top:clamp(40px,5vw,56px)}
 
 /* prototype */
 .proto{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px 16px}
@@ -173,6 +207,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 footer b{color:var(--lime);font:500 18px/1 "Exo 2",Inter,sans-serif;letter-spacing:.04em}
 
 @media (max-width:860px){
+  .needs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .needs figure{grid-column:auto}
+  .move,.sel,.opts{grid-template-columns:minmax(0,1fr)}
   .site,.users,.req,.sim,.final{grid-template-columns:minmax(0,1fr)}
   .tiers{gap:20px}
   .proto{grid-template-columns:minmax(0,1fr)}
@@ -180,6 +217,9 @@ footer b{color:var(--lime);font:500 18px/1 "Exo 2",Inter,sans-serif;letter-spaci
   .proto .big img{flex:none;height:auto;aspect-ratio:4/3}
 }
 @media (max-width:640px){
+  .needs{grid-template-columns:minmax(0,1fr)}
+  .fig.scroll{overflow-x:auto}
+  .fig.scroll img{min-width:760px}
   .three{grid-template-columns:minmax(0,1fr)}
   .two{grid-template-columns:minmax(0,1fr)}
   .three img{aspect-ratio:4/3}
@@ -296,6 +336,45 @@ footer b{color:var(--lime);font:500 18px/1 "Exo 2",Inter,sans-serif;letter-spaci
   </div>
 </section>
 
+<section class="band" id="needs" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="sec">A space shaped by everyday needs</h2>
+      <p class="lead">Operating with limited economic resources, the stall sustains the daily preparation and sale of dosas, idlis, fried snacks, tea and coffee. Rather than being designed for expansion, the space evolves through convenience, reuse and improvisation: vendors arrange objects wherever possible and adapt their activities around them.</p>
+    </div>
+    <div class="needs">
+      <figure><img src="img/need-1.jpg" width="1500" height="1053" loading="lazy" alt="A vendor at a red cart crowded with jars, bowls and utensils, with more items on the floor."><figcaption><b>Convenience-driven placement</b><span>Ingredients and utensils occupy available surfaces and floor space.</span></figcaption></figure>
+      <figure><img src="img/need-2.jpg" width="1500" height="1053" loading="lazy" alt="A vendor crouching on the ground beside large vessels and a stool stacked with plates."><figcaption><b>Activities around objects</b><span>Working postures shift to access objects at different levels.</span></figcaption></figure>
+      <figure><img src="img/need-3.jpg" width="1500" height="1053" loading="lazy" alt="A vendor cooking on a firewood stove surrounded by vessels, crates and a stool."><figcaption><b>Distributed work</b><span>Preparation, cooking and service share an informal working area.</span></figcaption></figure>
+      <figure><img src="img/need-4.jpg" width="1500" height="949" loading="lazy" alt="Under a yellow tarpaulin roof, carts and supports hold food trays and cooking equipment."><figcaption><b>Makeshift adaptations</b><span>Existing carts, stools and supports take on multiple functions.</span></figcaption></figure>
+      <figure><img src="img/need-5.jpg" width="1500" height="921" loading="lazy" alt="A vendor handing a plate of food to seated customers inside the stall."><figcaption><b>Sequence without zoning</b><span>Tasks follow a sequence, but the space is not arranged to match.</span></figcaption></figure>
+      <figure class="venn"><h3>Spatial negotiation</h3><img src="img/venn.png" width="560" height="563" loading="lazy" alt="Four overlapping circles: people, objects, activities and space."><p>The stall functions through continuous negotiation between people, objects, activities and available space.</p></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="movement" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="sec">Movement &amp; spatial behaviour</h2>
+      <p class="lead">Movement between work zones, shared customer access and changing occupation of the stall.</p>
+    </div>
+    <div class="move">
+      <img src="img/movement.jpg" width="1425" height="1302" loading="lazy" alt="Plan of the existing stall with Cart 2, the cooking zone, the rented main cart, seating and the entry. Arrows trace the two vendors' paths between the work areas and the customers' paths between the entry, carts and seating.">
+      <div class="obs">
+        <h3>Spatial observations</h3>
+        <ul>
+          <li><h4>Vendor movement</h4><p>Repeated journeys connect preparation, cooking, serving, storage and washing.</p></li>
+          <li><h4>Customer movement</h4><p>Customers approach, wait, collect food and move to seating or leave.</p></li>
+          <li><h4>Shared threshold</h4><p>The narrow entrance creates crossing paths and possible congestion.</p></li>
+          <li><h4>Informal seating</h4><p>Movable stools and charpai change the space available for movement.</p></li>
+          <li><h4>Rain-related shift</h4><p>Vendor activity concentrates near cooking; customers seek dry seating.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="requirements" style="padding-top:0">
   <div class="wrap">
     <div class="head">
@@ -338,9 +417,37 @@ footer b{color:var(--lime);font:500 18px/1 "Exo 2",Inter,sans-serif;letter-spaci
       <div class="z3"><b>Serving / payment</b><span>2.100 m² · 20%</span></div>
       <div class="z4"><b>Storage</b><span>1.575 m² · 15%</span></div>
     </div>
-    <div class="why">
-      <p class="lead">Positioning preparation between the gas and firewood stoves creates a shared working surface and separates the heat sources.</p>
-      <p class="note">The central location keeps batter, utensils, vessels and plating close to both cooking processes, reducing unnecessary movement before serving. 12 arrangements were drawn on a 100 mm grid before two were shortlisted.</p>
+
+    <div class="block">
+      <h3 class="h3">Layout explorations</h3>
+      <p class="sub">Spatial configurations showing the relationship between cooking, preparation, serving and buffer zones.</p>
+      <figure class="fig scroll"><a href="img/explorations.png" target="_blank" rel="noopener" aria-label="Open the layout explorations at full size"><img class="dia" src="img/explorations.png" width="2388" height="1332" loading="lazy" alt="Twelve stall layouts drawn on a 100 mm grid in footprints from 3400 × 2000 to 5000 × 2000 mm, each placing serving, preparation, both cooking zones and a buffer differently."></a></figure>
+      <ul class="key">
+        <li><i style="background:#14AE5C"></i>Serving</li>
+        <li><i style="background:#FFD755"></i>Preparation</li>
+        <li><i style="background:#E03E1A"></i>Both cooking zones</li>
+        <li><i style="background:#93BCDA"></i>Buffer</li>
+      </ul>
+      <p class="note">Scale: 1 block = 100 mm</p>
+    </div>
+
+    <div class="block">
+      <h3 class="h3">Selected layout direction</h3>
+      <p class="subhead" style="margin-top:22px">Central preparation: layout variations</p>
+      <div class="sel">
+        <div>
+          <h4 class="h4">Why preparation is central</h4>
+          <p class="lead">Positioning preparation between the gas and firewood stoves creates a shared working surface and separates the heat sources.</p>
+          <p class="note">The central location keeps batter, utensils, vessels and plating close to both cooking processes, reducing unnecessary movement before serving.</p>
+        </div>
+        <img class="dia" src="img/variations.png" width="1464" height="534" loading="lazy" alt="Five plan variations, A to E, each with preparation between the gas stove and the firewood stove and two vendors at the counter.">
+      </div>
+      <p class="subhead">Two shortlisted configurations</p>
+      <figure class="fig scroll"><img class="dia" src="img/options.png" width="2265" height="552" loading="lazy" alt="Option 1: an 1800 by 600 mm prep counter with a 600 mm firewood stove at its end and a 600 by 900 mm gas stove below. Option 2: a 1000 by 600 mm prep counter with a 900 by 600 mm gas stove and a 600 by 600 mm firewood stove below it on either side."></figure>
+      <div class="opts">
+        <div><h4 class="h4">Option 1: 1800 mm prep</h4><ul><li>Continuous shared counter; zero-step stove-to-prep transfer.</li><li>Prep doubles as heat buffer, saving floor space.</li><li>Ample room for batter, chutneys and plating.</li><li>Corner holds bulky vessels; generous stove separation.</li></ul></div>
+        <div><h4 class="h4">Option 2: 1000 mm prep</h4><ul><li>Dedicated finishing counter for Person B.</li><li>Compact triangle between the three workstations.</li><li>Shorter travel distances support quicker workflow.</li><li>Easier circulation than a long continuous counter.</li></ul><p class="con"><b>Con:</b> Limited prep space can cause crowding and overlapping movement.</p></div>
+      </div>
     </div>
 
     <div class="block">
