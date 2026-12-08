@@ -42,26 +42,19 @@ ul,ol{padding:0;list-style:none}
 
 /* hero */
 .hero{padding-top:clamp(56px,8vw,104px);text-align:center}
-.hero .meta{color:#7C7C7C;font-size:14px}
-.hero h1{font:500 clamp(56px,10vw,132px)/1 "Exo 2",Inter,sans-serif;color:var(--lime);letter-spacing:.03em;margin-top:18px}
-.hero .tag{color:#9C9C9C;font-weight:400;font-size:clamp(17px,1.8vw,22px);margin-top:16px}
+.hero .meta{color:var(--g);font-size:14px}
+.hero h1{font:500 clamp(56px,10vw,132px)/1 "Exo 2",Inter,sans-serif;color:var(--ink);letter-spacing:.03em;margin-top:18px}
+.hero .tag{color:var(--body);font-weight:400;font-size:clamp(17px,1.8vw,22px);margin-top:16px}
 .heroimg{position:relative;margin-top:clamp(32px,5vw,56px)}
-.heroimg img{width:100%;height:clamp(300px,50vw,760px);object-fit:cover;object-position:50% 62%;filter:grayscale(1) contrast(1.15) brightness(.78)}
-.heroimg::before,.heroimg::after{content:"";position:absolute;left:0;right:0;pointer-events:none;z-index:1}
-.heroimg::before{top:0;height:30%;background:linear-gradient(var(--k),transparent)}
-.heroimg::after{bottom:0;height:38%;background:linear-gradient(transparent,var(--k))}
+.heroimg img{width:100%;height:clamp(300px,50vw,760px);object-fit:cover;object-position:50% 62%;filter:grayscale(1) contrast(1.05)}
 
 /* background */
 .lime{color:var(--lime)}
-#site h2{font-size:clamp(28px,3vw,36px);line-height:1.1;margin-bottom:22px}
-#site .lead{color:#F2F2F2}
 .site{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:clamp(40px,5vw,64px);align-items:start}
 .conds{display:grid;gap:28px}
-.conds h3{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:600;color:#fff}
-.conds p{color:var(--g);margin-top:6px;padding-left:22px}
+.conds h3{display:flex;align-items:center;gap:12px;font-size:18px;font-weight:600}
+.conds p{color:var(--body);margin-top:6px;padding-left:21px}
 .gdot{position:absolute;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(190,242,100,.25),0 0 20px 7px rgba(190,242,100,.5)}
-.conds .gdot{position:static;margin:0;flex:none}
-.to-light{height:clamp(90px,12vw,180px);background:linear-gradient(var(--k),var(--l))}
 
 /* callout figures */
 .call{position:relative}
@@ -236,21 +229,23 @@ footer b{color:var(--lime);font:500 18px/1 "Exo 2",Inter,sans-serif;letter-spaci
 </head>
 <body>
 
-<header class="hero dark" id="top">
+<header class="hero" id="top">
   <div class="wrap">
     <p class="meta">Space Design · Semester 7 · NID Andhra Pradesh</p>
     <h1>DOSA STALL</h1>
     <p class="tag">A modular roadside workspace for two vendors</p>
   </div>
-  <div class="heroimg"><img src="img/hero.jpg" width="2400" height="1090" alt="The existing roadside stall at dusk: a bamboo and tarpaulin shelter with stools, a charpai and a parked scooter in front."></div>
+  <div class="heroimg"><img src="img/hero.jpg" width="2400" height="1090" alt="The existing roadside stall under an overcast sky: a bamboo and tarpaulin shelter with stools, a charpai and a parked scooter in front."></div>
 </header>
 
 
-<section class="dark band" id="site">
+<section class="band" id="site">
   <div class="wrap">
-    <h2 class="lime">Background</h2>
+    <div class="head">
+    <h2 class="sec">Background</h2>
     <p class="lead">Located along a developing road corridor near NID AP and VIT, these makeshift food stalls occupy available roadside spaces to serve the everyday needs of people working, studying and travelling through the area.</p>
-    <p class="note">The stall is not an isolated structure. Its configuration and continued operation depend on its relationship with the changing site and surrounding environment.</p>
+    <p class="note c">The stall is not an isolated structure. Its configuration and continued operation depend on its relationship with the changing site and surrounding environment.</p>
+    </div>
     <div class="site">
       <figure class="call map">
         <img class="bw" src="img/map.jpg" width="1206" height="678" alt="Satellite map of the road junction in Amaravati where the stall stands.">
@@ -259,16 +254,15 @@ footer b{color:var(--lime);font:500 18px/1 "Exo 2",Inter,sans-serif;letter-spaci
         <figcaption class="tagbox"><b>Stall junction</b>Amaravati, Andhra Pradesh. Visible from the road, reachable on foot or by two-wheeler.</figcaption>
       </figure>
       <ul class="conds">
-        <li><h3><i class="gdot"></i>Developing infrastructure</h3><p>Ongoing road construction influences the availability and continuity of roadside spaces.</p></li>
-        <li><h3><i class="gdot"></i>Environmental exposure</h3><p>Cleared surroundings and limited tree cover leave the stalls exposed to strong winds, direct sunlight, dust and rain.</p></li>
-        <li><h3><i class="gdot"></i>Temporary occupation</h3><p>Vendors establish their setups using locally available materials and adapt them to the available site.</p></li>
+        <li><h3><i class="ldot"></i>Developing infrastructure</h3><p>Ongoing road construction influences the availability and continuity of roadside spaces.</p></li>
+        <li><h3><i class="ldot"></i>Environmental exposure</h3><p>Cleared surroundings and limited tree cover leave the stalls exposed to strong winds, direct sunlight, dust and rain.</p></li>
+        <li><h3><i class="ldot"></i>Temporary occupation</h3><p>Vendors establish their setups using locally available materials and adapt them to the available site.</p></li>
       </ul>
     </div>
   </div>
 </section>
-<div class="to-light" aria-hidden="true"></div>
 
-<section class="band" id="field" style="padding-top:clamp(24px,4vw,56px)">
+<section class="band" id="field" style="padding-top:0">
   <div class="wrap head">
     <h2 class="sec">Field study</h2>
     <p class="lead">An informally assembled roadside workspace where lightweight shelter, improvised utilities and flexible customer seating extend beyond the enclosed area.</p>
