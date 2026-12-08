@@ -14,13 +14,19 @@
    2,3,7,10,16,17,18,20,22,44,46,47). Exported as PDF (Canva refused JPG export) and rendered with PyMuPDF at
    2880 wide to images/street-dogs/f01-f12.jpg (Dec 8 2026). The leftover "4" step badge on the map slide (f04)
    was painted out of the image only. Slides sit edge to edge, like sugarcane.html. */
-html,body{margin:0;background:#fff}
+/* Full-width slides looked "very enlarged" (her words, Dec 8), so the slides sit at slide size, centred,
+   on a light grey page so the white slides keep their edges, with a gap between them. */
+html,body{margin:0;background:#f2f2f0}
 body{-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.doc{max-width:960px;margin:0 auto;padding:40px 24px 0}
 .doc img{display:block;width:100%;height:auto}
-/* white space between the slides (she asked, Dec 8) */
-.doc img + img{margin-top:clamp(28px,5vw,72px)}
-/* no "Next project" card here, so the footer sits straight under the last slide */
-.nx{padding-top:0}
+.doc img + img{margin-top:40px}
+@media (max-width:809px){
+  .doc{padding:20px 12px 0}
+  .doc img + img{margin-top:16px}
+}
+/* no "Next project" card here, so the footer sits under the last slide, on the same grey */
+.nx{padding-top:0;background:transparent}
 </style>
 
 <header class="site-head">
