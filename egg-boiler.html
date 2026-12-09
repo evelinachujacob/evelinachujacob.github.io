@@ -17,13 +17,14 @@
    since rescale() leaves them and 2x truncates), and the top 500 units (the render area, above the subtitle at
    y 528) are cut off, so tile t0 starts with the subtitle. Tiles: images/egg-boiler/d1/t0-t4.jpg, 2880 wide.
    The loop (hero.mp4, Blender, white, cropped to the boiler) is centred at x 824/1754 = 47%, the centre of her
-   title, and sized so loop + title fill the first screen (title block = 221 units = 12.6vw).
+   title. It fills the whole first screen under the header, so the title only comes up on scroll (her ask, Dec 9).
+   On phones the loop is as wide as the screen and sits in the middle of it.
    multiply blends the video's white into the page so no edge shows. */
 html,body{margin:0;background:#fff}
 body{-webkit-font-smoothing:antialiased;overflow-x:hidden}
-.intro{position:relative;padding-top:16px;
-  height:clamp(300px,min(calc(100svh - 75px - 12.6vw - 24px),calc(112vw - 36px)),1000px)}
-.intro video{position:absolute;top:16px;left:47%;transform:translateX(-50%);height:calc(100% - 16px);width:auto;
+.intro{position:relative;height:max(300px,calc(100vh - 75px));height:max(300px,calc(100svh - 75px))}
+.intro video{position:absolute;top:50%;left:47%;transform:translate(-50%,-50%);
+  height:min(calc(100% - 32px),calc(112vw - 36px));width:auto;
   aspect-ratio:1170/1310;display:block;mix-blend-mode:multiply;pointer-events:none;background:#fff}
 @media (max-width:700px){.intro video{left:50%}}
 .doc img{display:block;width:100%;height:auto}
